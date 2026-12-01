@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0f2419,100:1ed760&height=200&section=header&text=Irfan%20Ul%20Islam&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20%26%20PWA%20Developer&descAlignY=60&descSize=17" width="100%" alt="Irfan Ul Islam Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:0f2419,100:1ed760&height=200&section=header&text=Irfan%20Ul%20Islam&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Web%20Developer&descAlignY=60&descSize=17" width="100%" alt="Irfan Ul Islam Header Banner" />
 </div>
 
 <p align="center">
