@@ -1,4 +1,4 @@
-name: Update GitHub Stats
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -8,25 +8,25 @@ on:
     branches: ["main"]
     paths:
       - ".github/workflows/metrics.yml"
-      - "scripts/update-stats.mjs"
 
 jobs:
-  update-stats:
+  generate:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Generate github-contribution-grid-snake.svg
+        uses: Platane/snk/svg-only@v3
         with:
-          node-version: "20"
-      - name: Generate GitHub Stats & Top Languages SVGs
+          github_user_name: irfan-irtiza
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/update-stats.mjs
-      - name: Commit updated SVGs
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-stats.svg top-langs.svg
-          git diff --staged --quiet || (git commit -m "Update GitHub stats SVGs" && git push)
