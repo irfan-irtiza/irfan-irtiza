@@ -18,9 +18,7 @@ Software Engineer & Web Developer building fast, real-time web applications, PWA
       <img src="./metrics.left.svg" alt="GitHub Overview, Coding Habits & Technologies" width="100%" />
     </td>
     <td valign="top" width="50%">
-      <img src="./metrics.pagespeed.svg" alt="PageSpeed Insights for irfanulislam.web.app" width="100%" />
-      <br />
-      <img src="./metrics.right.svg" alt="3D Contributions Calendar & Most Used Languages" width="100%" />
+      <img src="./metrics.right.svg" alt="3D Contributions Calendar" width="100%" />
     </td>
   </tr>
 </table>
