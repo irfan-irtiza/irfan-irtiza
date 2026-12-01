@@ -15,7 +15,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate Left Column (Overview, Habits & Topics)
+      - name: Generate Left Column (Overview & Mastered Technologies)
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -23,18 +23,13 @@ jobs:
           filename: metrics.left.svg
           committer_branch: main
           template: classic
-          base: header, activity, community, repositories
+          base: header, activity, community
           config_timezone: Asia/Dhaka
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_charts: yes
-          plugin_habits_facts: no
           plugin_topics: yes
           plugin_topics_mode: mastered
           plugin_topics_limit: 20
 
-      - name: Generate Right Column (3D Calendar & Languages)
+      - name: Generate Right Column (3D Isometric Contributions Calendar)
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -45,21 +40,4 @@ jobs:
           base: ""
           config_timezone: Asia/Dhaka
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 1%
-          plugin_languages_other: yes
-
-      - name: Generate PageSpeed Insights (Portfolio)
-        continue-on-error: true
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          user: irfan-irtiza
-          filename: metrics.pagespeed.svg
-          committer_branch: main
-          template: classic
-          base: ""
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://irfanulislam.web.app
+          plugin_isocalendar_duration: full-year
