@@ -1,0 +1,33 @@
+<svg width="330" height="195" viewBox="0 0 330 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <style>
+    .title { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .lang-name { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .lang-pct { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+  </style>
+  <rect x="0.5" y="0.5" width="329" height="194" rx="10" fill="#11161d" stroke="#21262d"/>
+  <text x="22" y="34" class="title">Most Used Languages</text>
+  <g transform="translate(22, 58)">
+    <text x="0" y="0" class="lang-name">TypeScript</text>
+    <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
+    <rect x="0" y="8" width="179.08" height="7.5" rx="3.75" fill="#3178c6"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">79.59%</text>
+  </g>
+  <g transform="translate(22, 90)">
+    <text x="0" y="0" class="lang-name">JavaScript</text>
+    <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
+    <rect x="0" y="8" width="20.22" height="7.5" rx="3.75" fill="#f1e05a"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">8.99%</text>
+  </g>
+  <g transform="translate(22, 122)">
+    <text x="0" y="0" class="lang-name">HTML</text>
+    <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
+    <rect x="0" y="8" width="14.71" height="7.5" rx="3.75" fill="#e34c26"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">6.54%</text>
+  </g>
+  <g transform="translate(22, 154)">
+    <text x="0" y="0" class="lang-name">CSS</text>
+    <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
+    <rect x="0" y="8" width="4.83" height="7.5" rx="3.75" fill="#563d7c"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">2.15%</text>
+  </g>
+</svg>
