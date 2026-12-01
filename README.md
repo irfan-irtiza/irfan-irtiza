@@ -10,6 +10,23 @@ Software Engineer & Web Developer building fast, real-time web applications, PWA
 
 ---
 
+## 📊 GitHub Metrics
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <img src="./metrics.left.svg" alt="GitHub Overview, Coding Habits & Technologies" width="100%" />
+    </td>
+    <td valign="top" width="50%">
+      <img src="./metrics.pagespeed.svg" alt="PageSpeed Insights for irfanulislam.web.app" width="100%" />
+      <br />
+      <img src="./metrics.right.svg" alt="3D Contributions Calendar & Most Used Languages" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Featured Live Projects
 
 | Project | Highlights | Live App | Repository |
