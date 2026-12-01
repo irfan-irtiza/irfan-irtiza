@@ -12,8 +12,8 @@
   <a href="https://irfanulislam.web.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-irfanulislam.web.app-0d1117?style=for-the-badge&logo=firebase&logoColor=1ED760" alt="Portfolio" />
   </a>
-  <a href="https://x.com/_irfan_irtiza_" target="_blank">
-    <img src="https://img.shields.io/badge/X-@__irfan__irtiza__-0d1117?style=for-the-badge&logo=x&logoColor=1ED760" alt="X" />
+  <a href="https://www.instagram.com/__irfan__irtiza__/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@____irfan____irtiza____-0d1117?style=for-the-badge&logo=instagram&logoColor=1ED760" alt="Instagram" />
   </a>
   <a href="mailto:irfanulislam2006@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=1ED760" alt="Email" />
