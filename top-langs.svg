@@ -9,25 +9,25 @@
   <g transform="translate(22, 58)">
     <text x="0" y="0" class="lang-name">TypeScript</text>
     <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
-    <rect x="0" y="8" width="179.08" height="7.5" rx="3.75" fill="#3178c6"/>
-    <text x="286" y="15.5" text-anchor="end" class="lang-pct">79.59%</text>
+    <rect x="0" y="8" width="178.79" height="7.5" rx="3.75" fill="#3178c6"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">79.46%</text>
   </g>
   <g transform="translate(22, 90)">
     <text x="0" y="0" class="lang-name">JavaScript</text>
     <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
-    <rect x="0" y="8" width="20.22" height="7.5" rx="3.75" fill="#f1e05a"/>
-    <text x="286" y="15.5" text-anchor="end" class="lang-pct">8.99%</text>
+    <rect x="0" y="8" width="20.55" height="7.5" rx="3.75" fill="#f1e05a"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">9.13%</text>
   </g>
   <g transform="translate(22, 122)">
     <text x="0" y="0" class="lang-name">HTML</text>
     <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
-    <rect x="0" y="8" width="14.71" height="7.5" rx="3.75" fill="#e34c26"/>
-    <text x="286" y="15.5" text-anchor="end" class="lang-pct">6.54%</text>
+    <rect x="0" y="8" width="14.69" height="7.5" rx="3.75" fill="#e34c26"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">6.53%</text>
   </g>
   <g transform="translate(22, 154)">
     <text x="0" y="0" class="lang-name">CSS</text>
     <rect x="0" y="8" width="225" height="7.5" rx="3.75" fill="#e6edf3"/>
-    <rect x="0" y="8" width="4.83" height="7.5" rx="3.75" fill="#563d7c"/>
-    <text x="286" y="15.5" text-anchor="end" class="lang-pct">2.15%</text>
+    <rect x="0" y="8" width="4.82" height="7.5" rx="3.75" fill="#563d7c"/>
+    <text x="286" y="15.5" text-anchor="end" class="lang-pct">2.14%</text>
   </g>
 </svg>
